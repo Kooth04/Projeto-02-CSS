@@ -16,7 +16,7 @@ Confira abaixo o resultado da página em telas Desktop e Mobile:
 
 | Versão Desktop | Versão Mobile |
 | :---: | :---: |
-| <img src="./img/Desktop.png" alt="Easy Shopping Desktop" width="450"/> | <img src="./img/Mobile.png" alt="Easy Shopping Mobile" width="200"/> |
+| <img src="./assets/Desktop.png" alt="Easy Shopping Desktop" width="450"/> | <img src="./assets/Mobile.png" alt="Easy Shopping Mobile" width="200"/> |
 
 ## 🚀 Conceitos Aplicados
 * **HTML5:** Estruturação limpa e semântica.
